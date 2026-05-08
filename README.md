@@ -1,4 +1,4 @@
-# LawTime: AI-Powered Legal Task Management
+# LawTime: Automated Legal Task Management
 
 [![Expo](https://img.shields.io/badge/Expo-54.0.8-61DAFB?logo=expo)](https://expo.dev/)
 [![Flask](https://img.shields.io/badge/Flask-3.1.2-000000?logo=flask)](https://flask.palletsprojects.com/)
@@ -6,7 +6,7 @@
 [![Supabase](https://img.shields.io/badge/Supabase-PostgreSQL-3ECF8E?logo=supabase)](https://supabase.com/)
 [![Tests](https://img.shields.io/badge/tests-971%20passing-brightgreen)](#testing)
 
-_UoL undergraduate thesis project demonstrating multi-modal AI orchestration for mission-critical legal workflows using three pre-trained models (OCR, ASR, LLM)._
+_UoL undergraduate thesis project demonstrating automated mission-critical legal workflows using three pre-trained models (OCR, ASR, LLM)._
 
 ## 📖 Project Overview
 
@@ -53,7 +53,7 @@ Independent attorneys and small law firms in China face high malpractice risk fr
 
 ## ✨ Key Features
 
-- **🤖 Multi-Modal AI Orchestration**
+- **🤖 Multi-Modal Orchestration**
 
   - Qwen-VL-OCR: document intelligence
   - Paraformer-v2: Mandarin ASR with legal vocabulary
