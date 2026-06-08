@@ -18,7 +18,7 @@ Independent attorneys and small law firms in China face high malpractice risk fr
 - Uses a **propose–confirm workflow**: system drafts, lawyers approve.
 - Deploys in **China-first environments** with Alibaba Cloud + Supabase.
 
-⚡ **Impact:** shrinks a 5–10 minute manual process into ~15 seconds of AI-assisted scheduling.
+⚡ **Impact:** shrinks a 5–10 minute manual process into ~15 seconds of automated scheduling.
 
 <table style="width: 100%; border-collapse: collapse;">
   <tr>
