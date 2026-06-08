@@ -15,7 +15,7 @@ Independent attorneys and small law firms in China face high malpractice risk fr
 **LawTime** fills this gap:
 
 - Automates deadline extraction from summons images and Mandarin voice notes.
-- Uses a **propose–confirm workflow**: AI drafts, lawyers approve.
+- Uses a **propose–confirm workflow**: system drafts, lawyers approve.
 - Deploys in **China-first environments** with Alibaba Cloud + Supabase.
 
 ⚡ **Impact:** shrinks a 5–10 minute manual process into ~15 seconds of AI-assisted scheduling.
@@ -66,7 +66,7 @@ Independent attorneys and small law firms in China face high malpractice risk fr
   React Native + Expo, Material Design 3, iOS & Android.
 
 - **🧪 Robust Testing**  
-  971 tests (100% backend, 97% AI workflows, 547 frontend).
+  971 tests (100% backend, 97% agentic workflows, 547 frontend).
 
 - **🌐 China-Accessible Architecture**  
   Supabase with Row-Level Security (RLS), Alibaba Cloud SMS OTP + hosting.
@@ -80,20 +80,20 @@ Independent attorneys and small law firms in China face high malpractice risk fr
 - **Frontend:** React Native + Expo
 - **Backend:** Flask microservice + LangGraph
 - **Database:** Supabase (PostgreSQL + storage)
-- **AI Services:** Qwen-VL-OCR, Paraformer-v2, Qwen-3
+- **Third-Party Services:** Qwen-VL-OCR, Paraformer-v2, Qwen-3
 
-### 🤖 AI Workflow
+### 🤖 Agentic Workflow
 
 ![Agentic Workflow](images/agentic-flow.png)
 
-AI Workflows orchestrated with LangGraph (OCR path for documents, ASR path for voice). Graceful fallback ensures users always remain productive.
+Agentic Workflows orchestrated with LangGraph (OCR path for documents, ASR path for voice). Graceful fallback ensures users always remain productive.
 
 ## 📂 Repo Structure
 
 ```
 lawTime/
 ├── client/           # React Native + Expo mobile app
-├── server/           # Flask backend + AI microservice
+├── server/           # Flask backend + microservice
 ├── langgraph/        # Dev-only LangGraph playground (prompt + workflow testing)
 └── supabase/         # Supabase configuration files
 ```
@@ -142,7 +142,7 @@ cd client && npm test
 # Backend
 cd server && make test
 
-# AI Workflows
+# Agentic Workflows
 cd langgraph && make test
 ```
 
@@ -152,8 +152,8 @@ cd langgraph && make test
     <br><strong>Backend API Tests (100% Coverage)</strong>
   </div>
   <div style="text-align: center;">
-    <img src="images/langgraph-agent-tests.png" alt="AI Workflow Tests" style="width: 300px; height: auto; border: 1px solid #ddd; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1);">
-    <br><strong>AI Workflow Tests (97% Coverage)</strong>
+    <img src="images/langgraph-agent-tests.png" alt="Agentic Workflow Tests" style="width: 300px; height: auto; border: 1px solid #ddd; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1);">
+    <br><strong>Agentic Workflow Tests (97% Coverage)</strong>
   </div>
   <div style="text-align: center;">
     <img src="images/frontend-tests.png" alt="Frontend Tests" style="width: 300px; height: auto; border: 1px solid #ddd; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1);">
@@ -166,7 +166,7 @@ cd langgraph && make test
 | Component        | Tests   | Coverage      | Focus                              |
 | ---------------- | ------- | ------------- | ---------------------------------- |
 | **Backend API**  | 133     | 100%          | Authentication, error handling     |
-| **AI Workflows** | 291     | 97%           | OCR/ASR, routing, state management |
+| **Agentic Workflows** | 291     | 97%           | OCR/ASR, routing, state management |
 | **Frontend**     | 547     | Comprehensive | Hooks, stores, services, utilities |
 | **Total**        | **971** | **High**      | **End-to-end validation**          |
 
