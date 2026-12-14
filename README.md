@@ -104,25 +104,6 @@ lawTime/
 
 - Node.js v18+, Python 3.9+, Expo CLI, Git
 
-### Setup
-
-```bash
-# Clone and setup environment
-git clone https://github.com/lothronx/cm3070-lawtime.git
-cd lawTime
-
-# Copy environment files and configure
-cp client/.env.example client/.env.local
-cp server/.env.example server/.env.local
-
-# Create and activate Python virtual environment, install backend dependencies
-python -m venv .venv && source .venv/bin/activate && pip install -r server/requirements.txt
-
-# Install frontend dependencies
-cd client && npm install
-
-```
-
 ### Running
 
 ```bash
@@ -182,11 +163,3 @@ cd langgraph && make test
 - **Processing Time:** ~15s average per task
 - **User Studies:** satisfaction improved 3.2 → 4.3/5 across three prototype rounds
 - **Adoption Intent:** 70% of testers would adopt if reminders are added
-
-## 🔮 Future Work
-
-- Push notifications (schema implemented, delivery pending)
-- Recurring events + calendar sync
-- Offline support
-- Expanded document types (asset orders, transcripts)
-- WeChat integration for China adoption
